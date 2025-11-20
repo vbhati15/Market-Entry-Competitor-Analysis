@@ -1,0 +1,7 @@
+segment,city,competitor_primary,competitor_price,competitor_feature_score
+SMB,CityA,CompA,2499,7
+SMB,CityB,CompB,1999,6
+Consumer,CityA,CompC,399,5
+Consumer,CityB,CompC,399,5
+Enterprise,CityA,CompD,9999,9
+Enterprise,CityB,CompD,10999,8

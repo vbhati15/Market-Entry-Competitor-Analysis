@@ -1,0 +1,7 @@
+segment,city,estimated_customers,avg_price_per_customer,competitor_primary,competitor_price,competitor_feature_score,channel_cost_per_customer
+SMB,CityA,12000,1999,CompA,2499,7,300
+SMB,CityB,8000,1899,CompB,1999,6,350
+Consumer,CityA,50000,499,CompC,399,5,50
+Consumer,CityB,40000,499,CompC,399,5,45
+Enterprise,CityA,500,8999,CompD,9999,9,1200
+Enterprise,CityB,200,8999,CompD,10999,8,1500
